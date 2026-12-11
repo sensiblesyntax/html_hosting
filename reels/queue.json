@@ -1,15 +1,17 @@
 {
-  "_how_this_works": "The Growth Magnet MWF social post routine reads this file every Friday and publishes the FIRST entry whose caption first line is not already on Instagram 17841467565711486. To queue a new reel: commit the mp4 to reels/ and append an entry here. caption is used exactly as written on Instagram and as the Facebook description. Every reel must open with the g-head mascot hook (brand/g-mascot.png).",
+  "_how_this_works": "The Growth Magnet MWF social post routine reads this file every Friday and publishes the FIRST entry whose caption first line is not already on Instagram 17841467565711486. To queue a new reel: commit the mp4 and a 1080x1920 cover jpg to reels/ and append an entry here. caption is used exactly as written on Instagram and as the Facebook description. cover is the Instagram cover image. Every reel must open with the g-head mascot hook (brand/g-mascot.png), and its FIRST FRAME must already show that hook frame (no fade in from white or black), because Facebook uses the first frame as the thumbnail.",
   "reels": [
     {
       "file": "reels/adoption-ladder-explained-under-30-sec.mp4",
       "title": "The Adoption Ladder, Explained Under 30 Sec",
+      "cover": "reels/adoption-ladder-cover.jpg",
       "caption": "Your customers aren't stuck because they don't know you. They're stuck on a step. Which one?\n\nUnaware, Aware, Trial, Regular, Advocate. Most brands keep shouting at the bottom step, when the real money is in moving people up.\n\nComment the step your customers are stuck on.\n\nPartnering to Build & Scale\n#MarketingConcepts #PharmaMarketing #BrandStrategy #CustomerJourney #GrowthMagnet #MBA",
       "posted": "2026-12-11 IG 18107304308418749, FB 1723365789494727"
     },
     {
       "file": "reels/80-20-rule-explained-under-30-sec.mp4",
       "title": "The 80/20 Rule, Explained Under 30 Sec",
+      "cover": "reels/80-20-rule-cover.jpg",
       "caption": "Only 20% of your customers bring in 80% of the money. Do you know who they are?\n\nLine up your customers from biggest to smallest and the curve shoots up fast. A small group writes most of the business, yet most teams spread their best time evenly across everyone.\n\nComment how much of your time goes to your top 20%.\n\nPartnering to Build & Scale\n#MarketingConcepts #PharmaMarketing #BrandStrategy #ParetoPrinciple #GrowthMagnet #MBA",
       "posted": "2026-12-11 IG 18160417189475385, FB 1476148508032425"
     }
